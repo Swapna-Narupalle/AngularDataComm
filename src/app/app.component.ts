@@ -6,5 +6,11 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'AngularDataComm';
+  stuName = "Swapna";
+  stuLocation="";
+  getLocation(value:any){
+    //console.log("Trigger from child...")
+    console.log(value);
+    this.stuLocation = value;
+  }
 }
